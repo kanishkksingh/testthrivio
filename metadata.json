@@ -1,0 +1,9 @@
+{
+  "name": "Copy of thrivo1.54",
+  "description": "A premium, AI-powered black-and-white productivity suite designed for focus and clarity.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
